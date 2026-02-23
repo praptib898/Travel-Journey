@@ -1,0 +1,102 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+
+.imgg{
+    width: 320px; 
+  height: 200px; 
+  flex-shrink: 0;
+}
+
+img{
+  width: 100%; 
+  height: 100%;  
+  object-fit: cover; 
+}
+
+.journal{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 30px;
+  margin-top: 30px;
+  width: 80%;
+}
+
+.inside{
+  width: 94%;
+  margin: auto;
+}
+
+.header{
+  background-color: #F55A5A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  height: 60px;
+  gap: 12px;
+}
+
+.header img{
+  width: 2.5em;
+  height: auto;
+}
+
+.footer{
+  background-color: #F55A5A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  height: 60px;
+  gap: 5px;
+}
+
+.footer img{
+  width: 1em;
+  height: auto;
+}
+
+.flex{
+  margin-top: 70px;
+  margin-bottom: 80px;
+}
+
+.again{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+
+.flexbox{
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.flexbox img{
+  width: 20px;
+}
+
+.line{
+  line-height: 1.5;
+  padding-bottom: 20px;
+  padding-top: 10px;
+}
+
+p{
+  padding-bottom: 30px;
+  color: rgb(44, 44, 44);
+}
+
+h5{
+  letter-spacing: 1.5;
+}
+
+a{
+  font-size: 13px;
+  color: grey;
+}
